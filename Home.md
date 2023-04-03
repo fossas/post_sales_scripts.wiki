@@ -1,1 +1,1 @@
-Welcome to the post_sales_scripts wiki!
+Welcome to FOSSA support utilities page!
