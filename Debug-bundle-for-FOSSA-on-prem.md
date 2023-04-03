@@ -153,4 +153,4 @@ Once you're ready, ZIP up the folder and attach it to an email or Zendesk ticket
 
 ***
 
-#### Documented by @elldritch as of 04/03/2023
+Documented by @elldritch as of 04/03/2023
