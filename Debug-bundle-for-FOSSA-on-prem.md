@@ -151,4 +151,6 @@ Note that the debug bundle is an exact reproduction of your cluster's state, and
 
 Once you're ready, ZIP up the folder and attach it to an email or Zendesk ticket and send it to FOSSA Support.
 
-Documented by @elldritch as of 04/03/2023
+***
+
+#### Documented by @elldritch as of 04/03/2023
