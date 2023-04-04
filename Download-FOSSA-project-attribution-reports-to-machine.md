@@ -6,10 +6,11 @@ This guide will show you how to see FOSSA's endpoints to download FOSSA reports 
 
 ## How to do it
 In this example, we have a project called `potential-spoon` and we want to generate a report in plain text format.
-<img width="1373" alt="image" src="https://user-images.githubusercontent.com/1427948/229652756-509c5568-7af8-45ce-b0f9-1cb71f526dfa.png">
+<img width="1325" alt="image" src="https://user-images.githubusercontent.com/1427948/229854325-27050cac-732d-41e7-8772-044782f5181d.png">
 
 The fields that we want in this report are the following:
 #### Customize Report Information
+- Dependencies Summary
 - Direct Dependencies
 - Transitive Dependencies
 - Full License List
@@ -61,7 +62,7 @@ where the following query `include` parameters can be set to true. `format` will
 For example, here's how to call this endpoint:
 
 ```
-curl --location --request GET 'https://app.fossa.com/api/revisions/git%2Bgithub.com%2Fcmboling%2Fpotential-spoon%24f5b0ad1c10923475620c9b5bb5d0561271354e38/attribution/download?includeProjectLicense=&includeLicenseScan=&includeDependencySummary=&includeDirectDependencies=true&includeDeepDependencies=true&includeLicenseList=true&includeVulnerabilities=&format=TXT&includeLicenseHeaders=&download=true' \
+curl --location --request GET 'https://app.fossa.com/api/revisions/git%2Bgithub.com%2Fcmboling%2Fpotential-spoon%24f5b0ad1c10923475620c9b5bb5d0561271354e38/attribution/download?includeProjectLicense=&includeLicenseScan=&includeDependencySummary=true&includeDirectDependencies=true&includeDeepDependencies=true&includeLicenseList=true&includeVulnerabilities=&format=TXT&includeLicenseHeaders=&download=true' \
 --header 'Authorization: Bearer <fossa-full-access-token>'
 ```
 
