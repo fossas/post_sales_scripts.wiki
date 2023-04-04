@@ -1,3 +1,5 @@
+_This doc pertains to **helm chart 2.6.3+**, **FOSSA Core v4.10.7+**_
+
 # Using the debug bundle
 
 Since 2.6.0, the FOSSA chart has supported generating _debug bundles_. Debug bundles are ZIP files containing information about a FOSSA application and the cluster it's installed in.
