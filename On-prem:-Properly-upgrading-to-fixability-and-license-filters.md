@@ -18,5 +18,9 @@ backfill.performAsync();
 
 <img width="524" alt="image" src="https://user-images.githubusercontent.com/1427948/229904798-7692c3ec-6918-483f-85ec-c3d2cfe49317.png">
 
+### Other
+
+You may notice another backfill button for license identification. This ties to the declared/discovered license filter. Please perform the backfill for this function as well.
+
 
 Documented by Solomon on 4/3/2023
