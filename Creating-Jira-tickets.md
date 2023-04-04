@@ -1,6 +1,6 @@
 ### How to Create Jira Tickets
 
-#### Pre-requisites: 
+#### Pre-requisites
 
 We need the list of issue ids. Our official issues v2 docs are here: https://docs.fossa.com/docs/issues-api-configuration#listing-all-direct-licensing-issues-globally
 
