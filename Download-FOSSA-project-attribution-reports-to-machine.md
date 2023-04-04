@@ -26,6 +26,8 @@ Click on "Edit Dependency Info" to see the options.
 - Dependency Paths
 
 #### Calling the endpoints
+
+##### Set the dependency metadata information
 To download the report with all of the fields that you need, we **first** need to set the dependency metadata information via the following endpoint: `PUT https://app.fossa.com/api/projects/<project-locator>` where the `bom_column_settings[]=<attribute>` is the body.
 
 For example, here's how to call this endpoint:
@@ -39,7 +41,10 @@ curl --location --request PUT 'https://app.fossa.com/api/projects/<project-locat
 --data-urlencode 'bom_column_settings[]=DependencyPaths'
 ```
 
-After running this you should see get s `200 OK` along with a JSON response. The next thing to do is to run the following endpoint: 
+After running this you should see get s `200 OK` along with a JSON response. 
+
+##### Download the actual report in plain text
+The next thing to do is to run the following endpoint: 
 https://app.fossa.com/api/revisions/<encoded-project-locator-with-revision>/attribution/download
 
 where the following query `include` parameters can be set to true. `format` will be TXT in this example and `download` is required to be set to true:
