@@ -45,7 +45,7 @@ After running this you should see get s `200 OK` along with a JSON response.
 
 ##### Download the actual report in plain text
 The next thing to do is to run the following endpoint: 
-https://app.fossa.com/api/revisions/<encoded-project-locator-with-revision>/attribution/download
+`GET https://app.fossa.com/api/revisions/<encoded-project-locator-with-revision>/attribution/download`
 
 where the following query `include` parameters can be set to true. `format` will be TXT in this example and `download` is required to be set to true:
 
@@ -63,18 +63,8 @@ where the following query `include` parameters can be set to true. `format` will
 For example, here's how to call this endpoint:
 
 ```
-https://app.fossa.com/api/revisions/git%2Bgithub.com%2Fcmboling%2Fpotential-spoon%24f5b0ad1c10923475620c9b5bb5d0561271354e38/attribution/download?
-
-includeProjectLicense=&
-includeLicenseScan=&
-includeDependencySummary=&
-includeDirectDependencies=true&
-includeDeepDependencies=true&
-includeLicenseList=true&
-includeVulnerabilities=&
-format=TXT&
-includeLicenseHeaders=&
-download=true
+curl --location --request GET 'https://app.fossa.com/api/revisions/git%2Bgithub.com%2Fcmboling%2Fpotential-spoon%24f5b0ad1c10923475620c9b5bb5d0561271354e38/attribution/download?includeProjectLicense=&includeLicenseScan=&includeDependencySummary=&includeDirectDependencies=true&includeDeepDependencies=true&includeLicenseList=true&includeVulnerabilities=&format=TXT&includeLicenseHeaders=&download=true' \
+--header 'Authorization: Bearer <fossa-full-access-token>'
 ```
 
 The output should be the report in plain text, which you can pipe to a plain text file.
