@@ -1,5 +1,3 @@
-# Download FOSSA project attribution reports to machine
-
 This guide will show you how to see FOSSA's endpoints to download FOSSA reports to your machine.
 
 ## Pre-requisites
