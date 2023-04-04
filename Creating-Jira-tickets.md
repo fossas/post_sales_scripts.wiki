@@ -41,7 +41,7 @@ Notes: Quick way to get the jiraId is to open up devtools, create a test ticket 
 
 ----------------------------------------------------------------------------------------------------------------
 
-#### Example creating licensing Jira tickets:
+#### Example creating licensing Jira tickets
 
 ```
 PUT https://app.fossa.com/api/v2/issues?category=licensing&scope%5Btype%5D=global&ids%5B0%5D=3178366&ids%5B1%5D=3178375&ids%5B2%5D=3178372
