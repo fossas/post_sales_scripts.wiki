@@ -10,7 +10,7 @@ The output should look like the following:
 ```
 ...,
 {
-  "id": 5300782,
+  "id": integer-id,
   "type": "branch",
   "name": "name-of-branch",
   "revision_id": "project-locator$revision-id",
