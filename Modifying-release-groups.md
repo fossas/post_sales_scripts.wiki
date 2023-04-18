@@ -44,10 +44,11 @@ Here's an example payload of that:
   ],
 	"action": "add"
 }
-
+```
 #### Fetching the latest revision of the projects
 If you want to use the latest revision of the projects you want in the release group, please see this [guide](https://github.com/fossas/post_sales_scripts/wiki/Retrieve-the-latest-revision-for-each-branch-of-a-project). 
-```
+
+#### Things to note about release groups
 Do note that specifying the policies and teams are optional though, so you'd have to adjust the first request payload above accordingly.
 
 
