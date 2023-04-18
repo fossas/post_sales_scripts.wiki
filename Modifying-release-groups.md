@@ -32,7 +32,7 @@ The API is POST https://app.fossa.com/api/project_group. Here's an example paylo
 }
 ```
 
-This assumes the teams have access to the repos in the release group. If not, you would have to run this endpoint first: `PUT https://app.fossa.com/api/teams/<team id>/projects`
+This assumes the teams have access to the projects in the release group. If not, you would have to run this endpoint first: `PUT https://app.fossa.com/api/teams/<team id>/projects`
 Here's an example payload of that:
 ```
 {
@@ -44,6 +44,9 @@ Here's an example payload of that:
   ],
 	"action": "add"
 }
+
+#### Fetching the latest revision of the projects
+If you want to use the latest revision of the projects you want in the release group, please see this [guide](https://github.com/fossas/post_sales_scripts/wiki/Retrieve-the-latest-revision-for-each-branch-of-a-project). 
 ```
 Do note that specifying the policies and teams are optional though, so you'd have to adjust the first request payload above accordingly.
 
