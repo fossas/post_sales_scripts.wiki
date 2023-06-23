@@ -65,9 +65,7 @@ Here's the request payload to update an existing release group:
 	"projects": [{
 		"projectId": "<project-locator>",
 		"branch": "<branch>",
-		"revisionId": "<project-locator>$<revision-id>",
-		"projectGroupReleaseId": <release-group-id-which-is-basically-the-version>
-	}],
+		"revisionId": "<project-locator>$<revision-id>"
 	"projectsToDelete": []
 }
 ```
@@ -79,12 +77,32 @@ Example:
 	"projects": [{
 		"projectId": "custom+8617/dummycom/experience-everything/experience-something",
 		"branch": "main",
-		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id",
-		"projectGroupReleaseId": some-number
+		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id"
 	}],
 	"projectsToDelete": []
 }
 ```
+
+Compared to the UI (when this endpoint is used), FOSSA will PUT the existing projects, plus the new ones you added, like so:
+
+```
+{
+	"title": "1.0",
+	"projects": [{
+		"projectId": "custom+8617/dummycom/experience-everything/experience-something",
+		"branch": "main",
+		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id",
+                "projectGroupReleaseId": <release-group-id>
+}, {
+		"projectId": "custom+8617/dummycom/experience-everything/experience-something",
+		"branch": "main",
+		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id"
+	}
+	}],
+	"projectsToDelete": []
+}
+```
+Notice the first project has the `projectGroupReleaseId` attribute in the payload. 
 
 You can get the latest revision by sorting the response by updatedAt
 API: `https://app.fossa.com/api/revisions?projectId=<url-encoded-project-locator>`
