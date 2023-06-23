@@ -81,7 +81,7 @@ Example:
 		"branch": "main",
 		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id",
 		"projectGroupReleaseId": some-number
-	}]
+	}],
 	"projectsToDelete": []
 }
 ```
