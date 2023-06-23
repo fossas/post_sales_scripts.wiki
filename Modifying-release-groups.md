@@ -104,6 +104,25 @@ Compared to the UI (when this endpoint is used), FOSSA will PUT the existing pro
 ```
 Notice the first project has the `projectGroupReleaseId` attribute in the payload. 
 
+Here's an example request call. Please note that this is a PUT request, not a POST request:
+
+```
+curl --location --request PUT 'https://app.fossa.com/api/project_group/123/release/1234 ' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer <full-access-token>' \
+--data '{
+    "title": "112",
+    "projects": [
+        {
+            "projectId": "custom+<org-id>/test-proj",
+            "branch": "v2023-summer-release",
+            "revisionId": "custom+34566/test-proj$revision123"
+        }
+    ],
+    "projectsToDelete": []
+}'
+```
+
 You can get the latest revision by sorting the response by updatedAt
 API: `https://app.fossa.com/api/revisions?projectId=<url-encoded-project-locator>`
 
