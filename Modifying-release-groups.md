@@ -37,10 +37,10 @@ Here's an example payload of that:
 ```
 {
 	"projects": [
-    "custom+12948/python-test", 
-    "custom+12948/github.com/fossas/fossa-vendored-dependencies-test", 
-    "custom+12948/git@github.com:fossas/post_sales_scripts.git", 
-    "custom+12948/c-cpp-test"
+    "custom+1xxx9/python-test", 
+    "custom+1xxx9/github.com/fossas/fossa-vendored-dependencies-test", 
+    "custom+1xxx9/git@github.com:fossas/post_sales_scripts.git", 
+    "custom+1xxx9/c-cpp-test"
   ],
 	"action": "add"
 }
@@ -75,9 +75,9 @@ Example:
 {
 	"title": "1.0",
 	"projects": [{
-		"projectId": "custom+8617/dummycom/experience-everything/experience-something",
+		"projectId": "custom+1xxx9/dummycom/experience-everything/experience-something",
 		"branch": "main",
-		"revisionId": "custom+8617/dummycom/experience-everything/experience-something$some-revision-id"
+		"revisionId": "custom+1xxx9/dummycom/experience-everything/experience-something$some-revision-id"
 	}],
 	"projectsToDelete": []
 }
